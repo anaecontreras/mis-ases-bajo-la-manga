@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Ases Bajo la Manga</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="div1">
+      <p class="badge">Mis Ases Bajo la Manga</p>
+      <h1>10 comandos Linux que todo Ingeniero en Informática debe dominar</h1>
+      <p class="lead">
+        Si hoy empezara de cero, esto sería lo primero que aprendería para dejar de pelear con la consola y empezar a
+        usarla como una ventaja real.
+      </p>
+      <div class="hero-actions">
+        <button id="themeToggle" class="btn btn-secondary" type="button" aria-label="Cambiar tema">Cambiar tema</button>
+        <a class="btn btn-primary" href="./Mis Ases Bajo la Manga-Ana Contreras 17205680.docx">Abrir Informe</a>
+      </div>
+    </div>
+
+    <div class="div2">
+      <img class="foto-personal" src="./foto.jpeg" alt="">
+      <p class="title-name">Ana Contreras - CI 17205680</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Distribución recomendada: MX Linux + XFCE</h2>
+      <p>
+        Despues de utilizar MX Linux, para mi actividad de crear una Distro personalizadaa para un perfil de usuario
+        especifico,
+        recomiendo <strong>MX Linux con escritorio XFCE</strong>: por ser un Sistema Operativo de código abierto,
+        rápido, estable,
+        configurable e ideal para trabajar en equipos modestos. Esta distro se caracteriza por:
+      </p>
+      <ul class="distro-list">
+        <li><strong>Tener una estabilidad práctica:</strong> excelente para estudiar y trabajar sin romper el sistema
+          cada semana.
+        </li>
+        <li><strong>Una Ligereza real:</strong> XFCE consume pocos recursos y te deja potencia para compiladores, VMs y
+          contenedores.</li>
+        <li><strong>Es base Debian:</strong> que cuenta con un enorme ecosistema, documentación abundante y repos
+          maduros.</li>
+        <li><strong>Herramientas MX:</strong> utilidades gráficas útiles cuando quieres resolver rápido sin perder
+          control técnico.</li>
+      </ul>
+      <p class="quote">“No necesitas la distro más famosa, necesitas la que te permita ser consistente.”</p>
+    </section>
+
+    <section id="comandos" class="commands">
+      <h2>Los 10 códigos/comandos esenciales para utilizar en la terminal</h2>
+      <div class="command-grid">
+        <article class="command-card">
+          <span class="command-number">01</span>
+          <h3>¿Dónde estoy?</h3>
+          <pre><code>pwd</code></pre>
+          <p>Muestra la ruta absoluta del directorio actual.</p>
+          <p class="use-case"><strong>Utilidad:</strong> evita errores antes de borrar, mover o compilar archivos.</p>
+          <button class="copy-btn" data-command="pwd">Copiar comando</button>
+        </article>
+
+        <article class="command-card">
+          <span class="command-number">02</span>
+          <h3>Ver contenido con detalle</h3>
+          <pre><code>ls -lah</code></pre>
+          <p>Lista archivos (incluidos ocultos), con permisos, tamaño legible y fechas.</p>
+          <p class="use-case"><strong>Utilidad:</strong> inspección rápida de estructura y permisos de un proyecto.</p>
+          <button class="copy-btn" data-command="ls -lah">Copiar comando</button>
+        </article>
+
+        <article class="command-card">
+          <span class="command-number">03</span>
+          <h3>Navegación eficiente</h3>
+          <pre><code>cd /ruta/del/proyecto
+cd -</code></pre>
+          <p><code>cd</code> cambia de directorio y <code>cd -</code> vuelve al directorio anterior.</p>
+          <p class="use-case"><strong>Utilidad:</strong> moverte veloz entre código, logs, scripts y configs.</p>
+          <button class="copy-btn" data-command="cd /ruta/del/proyecto">Copiar comando</button>
+        </article>
+
+        <article class="command-card">
+          <span class="command-number">04</span>
+          <h3>Buscar texto en todo un proyecto</h3>
+          <pre><code>grep -RIn "patron" .</code></pre>
+          <p>Busca recursivamente una cadena, mostrando número de línea.</p>
+          <p class="use-case"><strong>Utilidad:</strong> encontrar bugs, llaves API mal ubicadas o TODOs olvidados.</p>
+          <button class="copy-btn" data-command="grep -RIn &quot;patron&quot; .">Copiar comando</button>
+        </article>
+
+        <article class="command-card">
+          <span class="command-number">05</span>
+          <h3>Encontrar archivos por patrón</h3>
+          <pre><code>find . -type f -name "*.log"</code></pre>
+          <p>Localiza archivos por tipo y nombre en toda la jerarquía.</p>
+          <p class="use-case"><strong>Utilidad:</strong> limpieza, auditoría y mantenimiento de carpetas grandes.</p>
+          <button class="copy-btn" data-command="find . -type f -name &quot;*.log&quot;">Copiar comando</button>
+        </article>
+
+        <article class="command-card">
+          <span class="command-number">06</span>
+          <h3>Control de permisos</h3>
+          <pre><code>chmod +x script.sh</code></pre>
+          <p>Agrega permiso de ejecución a un script.</p>
+          <p class="use-case"><strong>Utilidad:</strong> ejecutar automatizaciones sin pelear con “Permission denied”.
+          </p>
+          <button class="copy-btn" data-command="chmod +x script.sh">Copiar comando</button>
+        </article>
+
+        <article class="command-card">
+          <span class="command-number">07</span>
+          <h3>Mantener el sistema al día</h3>
+          <pre><code>sudo apt update &amp;&amp; sudo apt upgrade -y</code></pre>
+          <p>Actualiza índices de paquetes y aplica mejoras disponibles.</p>
+          <p class="use-case"><strong>Utilidad:</strong> seguridad, estabilidad y compatibilidad de herramientas.</p>
+          <button class="copy-btn" data-command="sudo apt update &amp;&amp; sudo apt upgrade -y">Copiar comando</button>
+        </article>
+
+        <article class="command-card">
+          <span class="command-number">08</span>
+          <h3>Diagnóstico de servicios</h3>
+          <pre><code>sudo systemctl status nombre-servicio</code></pre>
+          <p>Consulta estado, uptime y errores básicos de un servicio.</p>
+          <p class="use-case"><strong>Utilidad:</strong> detectar rápidamente por qué no levanta tu backend o base de
+            datos.</p>
+          <button class="copy-btn" data-command="sudo systemctl status nombre-servicio">Copiar comando</button>
+        </article>
+
+        <article class="command-card">
+          <span class="command-number">09</span>
+          <h3>Leer logs como ingeniero</h3>
+          <pre><code>journalctl -xeu nombre-servicio</code></pre>
+          <p>Muestra logs recientes y explicativos del servicio indicado.</p>
+          <p class="use-case"><strong>Utilidad:</strong> depuración profunda cuando un servicio falla sin mensaje claro.
+          </p>
+          <button class="copy-btn" data-command="journalctl -xeu nombre-servicio">Copiar comando</button>
+        </article>
+
+        <article class="command-card">
+          <span class="command-number">10</span>
+          <h3>Respaldos confiables</h3>
+          <pre><code>rsync -avh --progress origen/ destino/</code></pre>
+          <p>Sincroniza carpetas preservando metadatos y mostrando progreso.</p>
+          <p class="use-case"><strong>Utilidad:</strong> copias de seguridad inteligentes y despliegues locales seguros.
+          </p>
+          <button class="copy-btn" data-command="rsync -avh --progress origen/ destino/">Copiar comando</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="card roadmap">
+      <h2>Plan express de aprendizaje (de 7 días) para dominar la terminal</h2>
+      <div class="roadmap-grid">
+        <div>
+          <h3>Días 1-2</h3>
+          <p><code>pwd</code>, <code>ls</code>, <code>cd</code>. Muévete sin pensar.</p>
+        </div>
+        <div>
+          <h3>Días 3-4</h3>
+          <p><code>grep</code>, <code>find</code>. Encuentra todo más rápido que en interfaz gráfica.</p>
+        </div>
+        <div>
+          <h3>Días 5-6</h3>
+          <p><code>chmod</code>, <code>systemctl</code>, <code>journalctl</code>. Diagnostica y corrige.</p>
+        </div>
+        <div>
+          <h3>Día 7</h3>
+          <p><code>apt</code> y <code>rsync</code>. Mantén y protege tu entorno de trabajo.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>La terminal no es una moda: es una ventaja competitiva para resolver problemas reales con precisión.</p>
+    <p class="mini">Escrito para aprender Linux como me habría gustado aprenderlo.</p>
+    <p>@2026 Ana Contreras</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
